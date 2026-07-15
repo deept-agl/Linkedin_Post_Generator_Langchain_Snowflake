@@ -1,0 +1,21 @@
+# created-by: streamlit-in-workspaces; skill-version=1.0.0
+definition_version: 2
+entities:
+  streamlit_app:
+    type: streamlit
+    query_warehouse: COMPUTE_WH
+    compute_pool: SYSTEM_COMPUTE_POOL_CPU
+    main_file: streamlit_app.py
+    external_access_integrations:
+      - pypi_access_integration
+    artifacts:
+      - pyproject.toml
+      - streamlit_app.py
+      - .streamlit/config.toml
+    identifier:
+      database: PERSONAL
+      schema: DETAILS
+      name: LINKEDIN_POST_LANGCHAIN
+    title: linkedin_post_langchain
+    run_mode: SpcsOnly
+    execute_as: OWNER
